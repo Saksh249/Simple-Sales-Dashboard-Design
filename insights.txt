@@ -1,0 +1,13 @@
+Insights:
+
+1.The Technology category has the highest sales (53.78%).
+It significantly outperforms both Furniture and Office Supplies categories.
+
+2.Sales across all regions (South, East, West, Central) are nearly equal (~1800 units).
+No single region dominates in sales.
+
+3.Sales are declining month-over-month:
+March recorded the highest sales (~3000), followed by February (~2000), and January had the lowest (~1500).
+This indicates a downward sales trend over time.
+
+4.Furniture category is second in sales share (33.53%), while Office Supplies has the lowest share (12.69%).
